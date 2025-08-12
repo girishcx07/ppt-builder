@@ -1,12 +1,28 @@
 {
-  "name": "shadcn-ui-monorepo",
+  "name": "ppt-builder",
   "version": "0.0.1",
   "private": true,
+  "description": "Open-source web-based PowerPoint builder",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ppt-builder.git"
+  },
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
     "build": "turbo build",
-    "dev": "turbo dev",
+    "dev": "turbo run dev --parallel",
     "lint": "turbo lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "test": "turbo run test",
+    "type-check": "turbo run type-check",
+    "clean": "turbo run clean",
+    "db:generate": "turbo run db:generate",
+    "db:push": "turbo run db:push",
+    "db:migrate": "turbo run db:migrate"
   },
   "devDependencies": {
     "@workspace/eslint-config": "workspace:*",

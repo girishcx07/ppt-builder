@@ -4,7 +4,10 @@
     "baseUrl": ".",
     "paths": {
       "@/*": ["./*"],
-      "@workspace/ui/*": ["../../packages/ui/src/*"]
+      "@workspace/ui/*": ["../../packages/ui/src/*"],
+      "@ppt-builder/editor": ["../../packages/editor/src/index.ts"],
+      "@ppt-builder/types": ["../../packages/types/src/index.ts"],
+      "@ppt-builder/core": ["../../packages/core/src/index.ts"]
     },
     "plugins": [
       {
